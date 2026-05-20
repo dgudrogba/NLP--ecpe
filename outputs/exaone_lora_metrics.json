@@ -1,0 +1,10 @@
+{
+  "num_samples": 215,
+  "json_parse_success_rate": 1.0,
+  "emotion_code_accuracy": 0.14883720930232558,
+  "emotion_span_exact_match": 0.7581395348837209,
+  "cause_span_exact_match": 0.6790697674418604,
+  "emotion_span_char_f1": 0.9076322575453583,
+  "cause_span_char_f1": 0.9102739959599269,
+  "pair_exact_match": 0.5209302325581395
+}

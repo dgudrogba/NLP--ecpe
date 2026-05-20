@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+peft
+bitsandbytes
+datasets
+sentencepiece
+protobuf
+tqdm
+pandas
+numpy
+scikit-learn
+google-genai
+matplotlib

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.env.*
+*.key
+*.pem
+
+*.log
+.cache/
+.staging/
+.DS_Store
+
+exaone_env/
+venv/
+.venv/
